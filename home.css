@@ -1,0 +1,175 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    
+}
+.navitems ul{
+    display: flex;
+    border: 2px solid white;
+    background-color: rgb(239, 234, 233);
+    color:black ;
+    margin-top: 20px;
+     box-shadow: rgba(0, 0, 0, 0.19) 0px 10px 20px, rgba(0, 0, 0, 0.23) 0px 6px 6px;;
+}
+.navitems ul li{
+    margin-right: 200px;
+    display: inline;
+    margin-left: 30px;
+    margin: 10px;
+
+}
+.navitems ul li a{
+     text-decoration: none;
+
+}
+.navitems ul li a:hover{
+    text-decoration: underline;
+    color: black;
+}
+
+
+
+.logo {
+    display: flex;
+    padding-left: 30px;
+    padding-top: 20px;
+}
+.logo input{
+   margin-left: 80px;
+   padding: 9px;
+   border-radius: 15px;
+}
+.logo li{
+    margin-left: 80px;
+    margin-right:0px;
+    list-style: none;
+}.logo li a{
+    text-decoration: none;
+}
+.logo li a:hover{
+    text-decoration: underline;
+    color: black;
+}
+.navbar-menu-toggle{
+    padding-left: 1200px;
+    display: none;
+
+}
+.header{
+    display: flex;
+    justify-content: center;
+    gap:50px;
+    padding-top: 40px;
+}
+.header-button{
+    padding-left: 20px;
+    padding-right: 20px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    margin-top: 10px;
+    background-color: #1D232C;
+    color: aliceblue;
+    cursor: pointer;
+}
+.service{
+    padding: 50px;
+}
+.serivec-coniter-1{
+    display: flex;
+    justify-content: space-between;
+}
+.serivec-coniter-2{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+
+}
+.serivec-coniter-2 div{
+    background-color: #F2F4F7;
+    border-radius: 5px;
+    padding: 10px;
+    margin-top: 30px;
+
+}
+.new-arrival{
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    padding: 10px;
+
+}
+.new-arrival-continer{
+    position: relative;
+    flex-basis: 20px;
+}
+.new-arrival button{
+    padding-left: 10%;
+    padding-right: 10%;
+    padding-top: 5%;
+    padding-bottom: 5%;
+    margin-top: 10px;
+    position: absolute;
+    top:50% ;
+    left: 18%;
+    background-color: antiquewhite;
+    border-radius: 9px;
+    border: none;
+}
+.tital{
+    padding-left: 15px;
+    margin-top: 10px;
+}
+.content{
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+    gap: 10px;
+    border: 2px solid rgb(210, 203, 203);
+    background-color: rgb(116, 202, 112);
+
+}
+.head{
+    position:absolute;
+   
+}
+.input{
+    padding-top: 40px;
+    border: none;
+   border-radius: 10px;
+    
+
+}
+.footer{
+    display: flex;
+    justify-content: center;
+    background-color: azure;
+
+}
+.footer-box-1{
+   
+    padding-top: 20px;
+}
+.footer-icons{
+    display: flex;
+    padding-left: 200px;
+    padding-top: 20px;
+}
+.footer-icons i{
+    padding-left: 10px;
+}
+@media screen AND (max-width:700){
+    .navbar-menu-toggle{
+        display: block;
+    }
+    .navitems{
+        display: none;
+    }
+    .hii{
+        display: none;
+    }
+}
+.header,.service{
+    background-color: beige;
+}

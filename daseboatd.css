@@ -1,0 +1,28 @@
+*{
+    box-sizing: border-box;
+    margin: 0px;
+    padding: 0px;
+}
+.dase{
+    display: fixed;
+    border: 2px solid rgb(172, 202, 166);
+    margin-right: 1000px;
+    padding-bottom: 338px;
+    padding-top: 10px;
+    border-color: none;
+    background-color: rgb(172, 202, 166);
+    border-radius: 8px;
+}
+.dase h2{
+    margin-top: 25px;
+    margin-bottom: 20px;
+    margin-left: 20px;
+}
+.dase p{
+    margin-left: 20px;  
+    padding-bottom: 18px;
+}
+.dase p a{
+    text-decoration: none;
+    color: blue;
+}
